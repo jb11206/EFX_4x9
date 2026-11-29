@@ -16,11 +16,10 @@ lake env lean lean/FundedCut.lean
 
 ## Route II: bounded charity
 
-Use the separate [bounded-charity environment](checks/bounded-charity-env). This fixes the compiler that produced the recorded verification, Lean 4.37.0-rc1, and Mathlib `2dc7c52a612156bc7b283c0c429483a9529a5d29`. Start again from the repository root:
+Use the separate [bounded-charity environment](checks/bounded-charity-env). This fixes the compiler that produced the recorded verification, Lean 4.37.0-rc1, and Mathlib `2dc7c52a612156bc7b283c0c429483a9529a5d29`. The checked-in lock comes from the actual verification workspace. Keep it for ordinary replay rather than running `lake update`. Start again from the repository root:
 
 ~~~sh
 cd checks/bounded-charity-env
-lake update
 lake exe cache get
 lake env lean --version
 lake env lean ../../lean/BoundedCharity.lean

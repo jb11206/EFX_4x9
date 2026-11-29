@@ -1,0 +1,9 @@
+name = "efx_current_validation"
+version = "0.1.0"
+defaultTargets = []
+
+[[require]]
+scope = "leanprover-community"
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "2dc7c52a612156bc7b283c0c429483a9529a5d29"
