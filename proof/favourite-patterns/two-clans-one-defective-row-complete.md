@@ -1,0 +1,49 @@
+# Two favorite clans: complete with at most one defective row
+
+## Statement and dependencies
+
+Four original nonnegative additive rows \(A,B,C,D\) choose the physical favorites \(x,x,y,y\), \(x\ne y\), on nine goods (seven pure goods \(L\)). Assume each pure pair costs at most native favorite at \(A,B,D\); no pure-pair cap is assumed at \(C\). The exception can have any number of over-cap pairs; no price inflation is needed in the final allocation. This proves a complete EFX allocation in the original rows, including ties and every physical deletion, including a zero-priced good.
+
+For a nonempty packet \(S\), write \(H_i(S)=\max_{g\in S}(S-g)_i\). Write \(\operatorname{Top}_2^i(S)\) for the greatest pair price on a set of at least two physical goods. In a synthetic auxiliary row at \(C\), raise only \(y_C\) to \(M=\max(y_C,\operatorname{Top}_2^C(L))\). A paid pure triple costs strictly above the row's synthetic native favorite; the synthetic price is relevant only at \(C\). Any synthetic allocation in which \(C\) does not own \(y\) restores immediately: only its comparisons to \(y\)-containing rival packets can decrease.
+
+The prior exact manuscripts needed here are [original-price opposite disjoint reserve proof](two-clans-one-pair-defect-opposite-disjoint-complete.md), the [cross-row disjoint router](two-clans-one-pair-defect-all-cross-row-disjoint.md), the [capped mate's own disjoint proof](two-clans-one-defective-row-own-disjoint.md), the [all-pure-pair-caps proof](two-clans-all-pure-pair-caps-complete.md) (for ordinary scalar and strict singleton constructions), and the [one-row scalar restoration](two-clans-one-defective-row-scalar-restoration.md). This note supplies the final directional complement repair and the correct restricted-veto router. The ordinary all-cap proof imposes a broader universal complementary veto; that broader condition must **not** be imported into this one-defect result.
+
+## Paid triple geometry after genuine disjoint exits
+
+All cross-row disjoint paid triples are resolved by the all-cross-row disjoint router, using original prices. If a single row owns two disjoint paid triples, take the larger priced of its two physical top triples from each paid group plus the last atom. That is a paid short side of a scalar \(3/4\): the complement contains the other paid group, and its pure three-head is no larger than the unchosen top triple because the omitted atom costs no more than the last atom. Then an opposite row can whole-choose. The bare mates guard the width head from cross-intersection (a paid triple disjoint from this paid short would trigger a restored cross-row exit), and the short head from pure2. If the cutter is in the \(x\)-clan, choose \(C\) as the opposite active row; if the cutter is \(C\), it is already active. In both cases \(C\) is pure and promotion restores. The only other own-disjoint cutter \(D\) is covered by the separate capped \(D\)-mate own disjoint proof at original prices. Thus assume the entire union of synthetic paid families is intersecting.
+
+In this residue, if \(T\) is any paid triple and \(W=L-T\), then \(H_i(W)\) is at most the synthetic native favorite at every row: any pure three-head exceeding it would be a paid triple disjoint from \(T\). This includes the *same owner* of \(T\), thanks to the own-disjoint exits above.
+
+## Directional \(D\)-paid short, shared-row accepts width
+
+Suppose \(D:T\) is paid and an \(x\)-row \(i\) satisfies \(W_i\ge H_i(T)\), \(W=L-T\) (size four). Let \(j\) denote its \(x\)-mate. The tentative layout is \(D:T,i:W,j:x,C:y\). The only potentially unsatisfied original row is \(C\); the \(D\)-paid receipt covers \(H_D(W)\), and the bare native \(x\) also pays the width head. If \(T_C\ge H_C(W)\), give \(C:T,D:y,i:W,j:x\). The bare \(D:y\) covers \(H_D(W)\) by paid-family intersection, and the active \(i:W\) keeps its old guard.
+
+Otherwise choose an actual \(C\)-top triple \(Q\subset W\), \(w=W-Q\), so \(Q_C=H_C(W)>T_C\), and \(w_C\) is cheapest in \(W\). If \(Q_C\le y_C\), the tentative layout already works since \(H_C(T)\le T_C<Q_C\). Hence \(Q_C>\max(y_C,T_C)\).
+
+First suppose \(Q_C\ge\operatorname{Top}_2^C(T+w)\). Try \(C:Q,D:T,i:y+w,j:x\). All rows except possibly \(i\) are guarded: \(C\)'s pure \(Q\) pays the \(T\)-head and the pair atoms; \(D,j\) have native floors. If \(i\) owes, use its largest actual pure pair \(E\) exposed by \(T\) or \(Q\). If \(E\subset T\), give \(i:E+w,D:y+(T-E),C:Q,j:x\). \(E_i\) buys the \(Q\)-head by maximality, \(y_i\) because the original \(i:y+w\) veto was strict, and the omitted \(T\)-atom because \(E\) is an actual dearest pair of \(T\) at \(i\). \(C:Q\) pays every possible head of \(E+w\) by the assumed **two**-price bound, and pays both atoms in \(D\)'s pair. The native guards use pure2. If instead \(E\subset Q\), swap \(i\) and \(C\), so \(i:Q,D:T,C:y+w,j:x\). Only \(C\) can owe: \(Q_i\ge E_i\) buys \(H_i(T)\) and both pair atoms. Moreover \(Q_i\) buys every \(T\)-atom, because \(H_i(T)\) already does. Thus the full literal opposite-disjoint reserve proof applies to the layout (it only needs \(i\)'s original three-head guard, then its ability to buy any newly exposed omitted \(T\)-atom in the native-\(D\) repair; it never needs \(Q_i\ge x_i\)). The other paid owner remains \(D:T\).
+
+Now suppose \(Q_C<\operatorname{Top}_2^C(T+w)\). The expensive pair must be \(d+w\), where \(d\) is a \(C\)-greatest atom in \(T\), as all pairs within \(T\) cost at most \(T_C<Q_C\). Write \(T=\{d,a,b\}\) and order \(a_D\ge b_D\). From \(d_C+w_C>Q_C>T_C\) we have \(a_C+b_C<w_C\), and in particular \(b_C\) is cheaper than every atom of \(W\).
+
+If any shared row \(k\) has \(T_k\ge H_k(W)\), give \(k:T,C:W,D:y\), and the other shared row \(x\) bare. \(C\)'s receipt \(W_C\ge Q_C>T_C\) buys \(H_C(T)\), and both bare rows buy the width head from family intersection and the short head from pure2. So assume \(T_k<H_k(W)\) at both shared rows. Choose either shared row \(k\), with native mate \(m\), and let \(\ell\) be a \(k\)-cheapest physical atom of \(W\). Try
+\[
+C:d+\ell,\qquad D:y+a,\qquad k:(W-\ell)+b,\qquad m:x.
+\]
+At \(C\), \(d+\ell\) costs more than \(Q_C\), which buys the width head: \(b_C<w_C\), so the width head is the three-atom \(W-\ell\) and costs at most \(Q_C\). It also buys both other pair atoms from \(d_C+\ell_C>Q_C>y_C\). At \(D\), \(y+a\) buys the opposite pair atoms, and its width head is at most
+\[
+\max\{H_D(W),\operatorname{Top}_2^D(W)+b_D\}\le y_D+a_D,
+\]
+using paid-family intersection and true pure2. At \(k\), the width receipt \(H_k(W)+b_k>T_k\) buys \(d_k,a_k\) and \(\ell_k\). Its only remaining test is the newly exposed \(y_k\). If that is bought, the bare \(m\) can owe only a pure three-head \(F\) of the width. Spend \(m:F\) if necessary, and give \(k:x+((W-\ell)+b-F)\), keeping the other two pairs. The \(F_m>x_m\) whole buys every pair atom; both native paired guards buy all their pure2/atomic heads, and \(C\) still buys \(H_C(F)\le Q_C\) and all pair atoms. This finishes when \(k\) buys \(y_k\).
+
+If \(k\) instead fails to buy \(y_k\), then \(y_k>H_k(W)+b_k\ge H_k(W)>T_k\). Thus use \(C:Q,D:T,k:y+w,m:x\). \(C\) buys the \(T\)-head and pair atoms with \(Q_C>\max(y_C,T_C)\); \(k\)'s \(y_k\) buys both pure heads because \(H_k(Q)\le H_k(W)\) and \(H_k(T)\le T_k\); the native \(D,m\) guards cover all their heads. This completes the directional \(D\)-paid short exit at original prices.
+
+## Safe veto directions suffice for the scalar router
+
+We only use the following true exits and their complementary vetoes:
+1. If a paid \(x\)-triple \(T\) has \((L-T)_C\ge H_C(T)\), give \(T\) to its owner, \(L-T\) to \(C\), and native bare anchors to their mates. The paid owner and bare mates buy the width head from family intersection; the bare mates also pay the short pure2 head. \(C\) is pure, so there is no promotion hazard.
+2. If any \(x\)-row buys \(H(T)\) from \(L-T\) for a \(D\)-paid triple \(T\), take the preceding directional complement repair. Otherwise **both** \(x\)-rows strictly veto that complement.
+
+Now choose any \(C\)-scalar cut \(P\,|\,W\) on all seven pure goods, with \(P\) short. Its scalar prices are unchanged by promotion. An \(x\)-paid \(T\subseteq W\) is impossible in the residue because \(L-T\) contains \(P\), and \(P_C\ge H_C(W)\ge H_C(T)\), triggering exit 1. If a \(D\)-paid \(T\subseteq W\) exists, then \(L-T\) also buys \(H_C(T)\) in the same way; at either shared row the strict veto from 2 ensures its \(T\)-whole buys \(H(L-T)\). Give \(C:L-T,i:T,D:y,j:x\). Both bare mates buy the width head from intersection and the short head from native pure2. Again no promotion hazard. Thus \(A,B,D\) all have restricted pure-three cap supported on this \(W\).
+
+This is **exactly** the restricted-width conclusion needed by the all-cap scalar router, and the argument never invokes an optional \(x\)-paid-short / \(D\)-wide outlet leaving \(C:y\) bare. If the cut is \(3/4\), the \(C\)-pure cutter construction works. If \(2/5\), use its scalar-width trials and width-head spends; all except the \(D\)-veto outlet keep \(C\) pure, and that one is fully restored by the one-pair-defect synthetic scalar restoration manuscript. If the short side is singleton, its price weakly covers the long-side five-head; equality can be converted to scalar \(2/5\) by padding the singleton with the cheapest outside atom. In the strict singleton case, the existing common-mark construction uses only the now verified restricted outside pure3 caps for \(A,B,D\) and true original \(y_C\ge\) the strict singleton mark price. Whenever \(C\) owns \(y\) there, it is bare or paired and buys only pure outside heads and exposed pure atoms. Thus every branch of that scalar restoration works at the original prices.
+
+This proves the claimed one-missing pure-pair-cap theorem. No \(D\)-width complement acceptance for an \(x\)-paid short is required.

@@ -1,0 +1,19 @@
+# Zero-common full triangle: the entire minimum-size-four funded regime
+
+Four additive rows have strict or weak selected physical favorites x,x,y,y. Let the zero-common, globally intersecting full paid-pair triangle be \(ab,ac,bc\), with \(ab\) paid only in X, \(ac,bc\) only in Y. There are four other pure outsider goods O; the triangle's three clean pools are \(M_e=\{e\}+O\), e=a,b,c. The minimum native-funded pure subset across these pools has size 4. This proves complete literal EFX throughout this regime, including ties and physical zero-valued deletions.
+
+Choose a funded four-set E in a clean pool M at its buyer D. If the complementary triangle pair P can be paid by the opposite clan, give D:E and P to its opposite-clan buyer, give x and y to the remaining native rows and append the one leftover outsider to either native anchor. Both active receipts reach their favorites; E's three-heads are all below native at every observer by global minimality, and the only other positive heads are atoms of pairs, covered natively.
+
+Thus assume P belongs to D's own clan. E must contain the unique triangle atom e of M, because an outsider-only funded four-set lies in every pool and gives the preceding opposite-paid exit. Moreover at D e strictly exceeds every triangle label f whose complementary pair is paid by the opposite clan: otherwise replace e by f and apply that exit.
+
+The same-clan mate C of D pays P. To verify this:
+- If D is X, e=c and P=ab. The failed substitution implies \(c_D>\max(a_D,b_D)\). If D bought ab, it would buy ac and bc, contradicting zero common. The other X C therefore pays ab.
+- If D is Y, e=a or b and P contains c and the other one of a,b, but not e. The failed substitution implies \(e_D>c_D\). At D P is strictly cheaper than ab, which no Y buys. Hence D does not pay P; its mate C does.
+
+Let h be the common favorite of D,C and g the opposite common favorite. In the five-good complement of P let w be the single physical unused good other than E, and put \(N=\{h,w\}\). D can receive either E or N: both receipts reach h, H_D(N)≤h, and H_D(E)<h by global size-four minimality. In particular this pair of offers is exact scalar EFX at D.
+
+Give one opposite row A bare g. Let the other opposite row B compare the whole prices of E,N. If the greater offer buys both exposed atoms of P at B, give B that offer, D the other, and C its paid P. C and A buy all E-deletion heads (native floors and global minimum), all N-deletion heads (individual atoms) and all relevant exposed pair atoms. D pays every corresponding bill at native floor from its scalar cut. B buys the other offered packet's head by whole choice, and P atom heads by the stated gate.
+
+Otherwise give B the raw pair P. Its full price at B is at least the failing atom and therefore strictly above both offered wholes; goods are nonnegative. It now buys both E,N heads, and A's bare g exposes zero. Instead let C whole-choose E,N, with D again getting the other. C's receipt reaches h since N was available, so buys both literal P atom heads; selection buys the remaining offered head. D native floor also covers P atom heads, and A's native bare g buys E heads by global minimum and both pair atom heads. This closes all cases.
+
+Together with the no-small-funded-pool theorem, only the minimum-size-three regime of this zero-common full triangle remains. The exchange above applies more generally to any independently clean pool with global three-head caps on E and a distinct same-clan buyer C of its complementary pair; in a full triangle, the mate requirement was forced and is not an extra assumption.

@@ -18,7 +18,8 @@ The target is EFX₀: zero observer-value goods are still tested, and inequaliti
 |---|---|---|
 | [FundedCut](lean/FundedCut.lean) | EFX4x9.efx_n4_m9 | EFX4x9.efx_four_agents_nine_goods |
 | [BoundedCharity](lean/BoundedCharity.lean) | EFX4x9.complete_efx_four_agents_nine_goods | EFX4x9.efx_exists_4x9 |
+| [Favourite patterns](lean/favourite-patterns/EFXFourThirdVerified.lean) | EFXFourThird.efx_four_agents_nine_goods | EFXFourThird.efx_four_agents_nine_goods_expanded |
 
 The funded-cut manuscript uses the three-agent, eight-good funded-cut argument contained in its appendix. The bounded-charity hand proof credits the bounded-charity update framework and includes a three-agent appendix following Chaudhury, Garg and Mehlhorn. Its exact Lean implementation instead proves the limited three-agent, eight-good funded-cut result in the same file and uses it at the dominant-good step. The bounded-charity hand theorem also treats fewer than nine goods by zero padding; the Lean artifact linked above proves the stated exactly-nine-goods theorem. These distinctions do not change the main 4×9 conclusion.
 
-The favourite-pattern route is tracked separately; no other complete 4×9 proof or solver certificate should be counted as a check of that route.
+The favourite-pattern route classifies the first physical favourite (choose one fixed label order for ties). Its five cases are 1+1+1+1, 2+1+1, 2+2, 3+1, and 4. The common-favourite proof supplies the exact input to the 3+1 case, not the reverse. The separate internal scalar allocations in the two-clan proof do not change these five outer cases. The formal endpoint fills every intermediate completion hypothesis using the same route's proved cases, not another complete 4×9 theorem or a solver certificate.

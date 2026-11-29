@@ -1,0 +1,23 @@
+# Empty-Y disjoint weak hub markets: one singleton and other size≥3
+
+This is an exact extension of the [disjoint multi-leaf proof](two-clans-empty-opposite-disjoint-multi-star.md) to the remaining market sizes. All weak paid pure edges are at X and share physical r, with disjoint X leaf markets: A has k≥3 paid leaves F_A and B's unique leaf is q not in F_A. Both Y have no paid pure pair. Finite nonnegative additive original prices, including ties and all physical zero deletions.
+
+General facts of the [disjoint multi-leaf proof](two-clans-empty-opposite-disjoint-multi-star.md) stay valid except the singleton B need not price r above q. At B both r and q strictly exceed every v∈V−q: replacing the cheaper atom of the weak paid r+q by any v≥that atom creates a forbidden extra weak paid edge. Thus actual padding E_B+any common-unpaid spare still has its original E_B head. At A with ≥3 paid leaves the hub remains strictly above all leaves by forbidden r-free pairs. Both rows' own paid leaves strictly exceed all own-unpaid ones.
+
+## Replacements in the outside-three argument
+
+The union |F|=k+1≥4, so the Y outside-triple cap proof is identical. A's physical top3 T_A lies entirely in F_A, hence omits B paid q. B's physical top3 T_B contains q and at most two A-paid leaves; it necessarily omits one or more A-paid leaves. Thus each funded orientation's exterior reserve E exists, is under-native at the T-owner by disjoint markets, and may be chosen greatest-priced exterior at the E-owner. The same High funding and Thin width tests apply. In the residual both tops fund, and both T_i pay all exterior r+leaf heads needed by the ordinary cutter: at B every exterior leaf outside T_B is B-unpaid (since q∈T_B). At A, any extra A-paid s∈T_B−T_A is no dearer at A than each atom in T_A; since T_B includes q not in T_A, there is at least one T_A atom outside T_B, so the A-greatest exterior chosen paid q_A is at least as dear at A as s. The other r+leaf guards follow directly from the general failure-of-Thin comparison in the [disjoint multi-leaf proof](two-clans-empty-opposite-disjoint-multi-star.md) §1. All r-free pairs remain native-capped. Thus the exact §1 ordinary cutter (three whole options at Y with X two-option scalar inequality) closes whenever the exterior to T_B contains ≥2 A-paid leaves.
+
+That condition holds when k≥4, and when k=3 but T_B uses at most one A leaf. Otherwise k=3, T_A=K+p is the entire big market, T_B=K+q where K={a,b} is its two physical leaves selected by B. The union again has four marks and two common-unpaid labels.
+
+## Crossed returns and the outside-four argument
+
+If either crossed T is native-funded at its opposite row, the the [disjoint multi-leaf proof](two-clans-empty-opposite-disjoint-multi-star.md) three-whole chooser is unchanged: the paid reserve r+q plus a common spare heats only native-capped heads at A because q and the common spare are both A-unpaid, and analogously r+p plus a common spare is safe at B. Own-funded outsider T always has pure2 heads native-capped.
+
+If both crossed T are under-native, take w A-cheapest and z B-cheapest common-unpaid spare as dictated by their failed Thin tests. At B, a,b are the two greatest prices in V−q because T_B=q+a+b is physical top3; at A, a,b as well as p are dearer than every unpaid leaf, including q,z. Thus
+[
+ H_B(K+p+w)=K_B+\max(p_B,w_B),\qquad H_A(K+q+z)=K_A+\max(q_A,z_A).
+]
+Failure of Thin at both orientations and each cross underfunded imply ((K+w)_B>(r+q)_B) and ((K+z)_A>(r+p)_A). This is exactly the crossed-family final entrance in the [disjoint multi-leaf proof](two-clans-empty-opposite-disjoint-multi-star.md) §2. It uses only these two lower bounds, p paid at A/unpaid at B, q paid at B/unpaid A, both common spares unpaid both, and each pair r+p or r+q has its two atoms above common spares at its own payer. All are proved above; the case z=w takes the same shared T chooser. In distinct z,w the four menus' contradiction at the one same physical Y observer is unchanged. Therefore either complete or outside cap3 at all four rows.
+
+The full native-outside4 normalization of the [disjoint multi-leaf proof](two-clans-empty-opposite-disjoint-multi-star.md) §3 also does not use an individual size≥2: quartet missing a mate leaf spends, or if containing every mate leaf and missing some own use that strictly dearer own one to replace any present mate leaf. A/Y cases leaving no missed paid leaf require U exactly F with |F|=4. Its complementary-bag dominance, if needed, and F versus r+two common-unpaid solve verbatim with actual head guards. Finally the public cap4 endgame applies since |F|≥4. This proves all empty-Y singleton versus large disjoint hub instances with original arbitrary finite nonnegative prices.

@@ -8,7 +8,6 @@ Run from the repository root. This environment pins Lean 4.36.0 and Mathlib `fc4
 
 ~~~sh
 lake --version
-lake update
 lake exe cache get
 lake env lean --version
 lake env lean lean/FundedCut.lean
@@ -25,6 +24,19 @@ lake env lean --version
 lake env lean ../../lean/BoundedCharity.lean
 ~~~
 
-The two source files use the same namespace and should be checked in separate processes. The concluding commands print the exact main theorem and its axioms. Each proof's two endpoints should report only `propext`, `Classical.choice`, and `Quot.sound`. Warnings about style or deprecated tactics do not invalidate a checked theorem; an error, a missing endpoint, an unproved case argument, or `sorryAx` does.
+## Route III: favourite patterns
+
+Use the root environment (Lean 4.36.0 and its pinned Mathlib commit), not the bounded-charity subdirectory. With Python 3 on the path, start from the repository root after fetching the pinned dependencies:
+
+~~~sh
+lake exe cache get
+lake env python3 scripts/check-favourite-patterns.py
+~~~
+
+On Windows, use `lake env py -3 -X utf8 scripts/check-favourite-patterns.py` if Python is installed through the Windows launcher. The replay requires Python 3.10 or later.
+
+This builds the project source modules in import order and independently checks the raw expanded theorem types and axiom reports. It does not reuse earlier project proof objects. Retain the checked-in dependency lock for this replay.
+
+The Route I and Route II Lean files use the same namespace and should be checked in separate processes. The concluding commands print the exact main theorem and its axioms. Each proof's two endpoints should report only `propext`, `Classical.choice`, and `Quot.sound`. Warnings about style or deprecated tactics do not invalidate a checked theorem; an error, a missing endpoint, an unproved case argument, or `sorryAx` does.
 
 [Checksums and scope](checks/verified-sources.md) establish which artifact was tested. A fresh local replay is the best independent check.

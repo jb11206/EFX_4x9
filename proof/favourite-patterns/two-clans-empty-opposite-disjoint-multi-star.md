@@ -1,0 +1,58 @@
+# Original-price (2+2): empty Y, disjoint shared-hub X markets each size at least two
+
+Four finite nonnegative additive rows (A,B,C,D) pick physical native favorites (x,x,y,y), x≠y. A pure good avoids x,y. All weak paid pure pairs (whole weakly at least that row's true native price) are confined to the X rows and a common physical hub r. The six other pure goods form V. The two exact nonempty paid leaf markets (F_A,F_B\subset V) are disjoint, and each has size at least two. Thus the paid union F has size 4,5 or 6. We prove original-price EFX, all literal deletions including zero. All outsiders pairs in V are native-capped, also every Y pure pair. Each X paid leaf strictly outranks every unpaid leaf at its row, and r strictly outranks every leaf (choose a different paid partner if an outside leaf prices at least r and use forbidden r-free pair). A set is funded if it reaches native. (H_i(S)) denotes its actual maximum deletion head.
+
+## 1. Outside-three native caps except the crossed two-by-two
+
+At Y, a funded outside3 T is disjoint from at least one physical X paid leaf because |F|≥4. Give T and its disjoint opposite paid pair to their two owners and pad the two native anchors with the unused pair. All receipts reach native, and every positive non-atomic head is a native-capped outside pair. Thus both Y cap all outside3.
+
+At X let (T_i) be global physical top3 of V. If its market has ≥3 leaves, (T_i) consists entirely of its own leaves, so it omits every mate-paid leaf. Otherwise its own two leaves both lie in (T_i), and at most one mate leaf entered, so it omits at least one mate leaf. For each native-funded (T_I), let J be its X-mate, let q be the greatest J-priced exterior leaf (V-T_I), and give J the disjoint paid pair (E=r+q). Highest exterior q is certainly J-paid because a compatible one exists and paid outranks unpaid. E is strictly under-native at I since markets disjoint. Let u,v be the two other exterior labels. The high-funding case in Section 1 of [outside-triple normalization](two-clans-same-hub-four-leaf-outside-triple-normalization.md) applies if ((T_I)_I>x_I+\max_I(u,v)), since (T_I) pays E at I. Otherwise select u I-dearer, v cheaper, (W=T_I+v). We have (H_I(W)=(T_I)_I\le x_I+u_I). If (H_J(W)\le E_J), use the thin-width case in Section 1 of [outside-triple normalization](two-clans-same-hub-four-leaf-outside-triple-normalization.md) (same A/E,B/W + native y, foreign x+u and greatest head switch). Both conclusions remain valid if any funding is at equality. Hence after these escapes fail:
+- If the other (T_J) is not funded, (H_J(W)<x_J\le E_J) was already an escape. Thus both top3 are funded if either is.
+- At each orientation ((T_J)_J\ge H_J(W)>r_J+q_J), and this buys (r+s) at J for **every** (s\in V-T_I), since q is J-greatest there. In fact ((T_J)_J) buys r+s for every (s\in V-T_J): any extra (s\in T_I-T_J) is either J-unpaid (already below native), or J-paid but outside its top3. In the latter case J has at least four paid leaves, and (T_I) uses at most one J-paid leaf (since either its three own, or its two own plus one extra). Thus at least one physical label of (T_J) is not in (T_I); q as J-greatest exterior is at least as costly as that label, hence at least (s_J).
+- If the exterior to some I's (T_I) contains ≥2 J-paid leaves, take w the J-highest exterior and form (P=x+w), (Q=r+((V-T_I)-w)). Q includes a second J-paid leaf, so is J-native-funded; P also. (H_J(Q)\le P_J) since each mixed r+leaf head is bought by x+w and the outside pair is legal; Q buys both P atoms natively. At I, (T_I) buys H(Q) from the previous exterior bound and natural outside pair cap. Give one arbitrarily fixed Y row D a greatest whole among (T_I,P,Q), with other Y C on its native y bare. If D takes P or Q, I retains (T_I) and J takes other scalar side; if D chooses (T_I), I chooses greater of P,Q (hence at least own native from P), J other. Every X buys clean T heads from native and relevant scalar/exterior/whole preference, and D greatest whole buys every deletion head. All positive nonatoms are pure two-heads, bought at C by its cap. Thus this entrance completes.
+
+The only remaining funded top3 pattern is exact |F_A|=|F_B|=2: if either market has ≥3, its top3 uses none of the opposite ≥2 market. Each top3 must use exactly one opposing leaf. Write (F_A=\{a,p\},F_B=\{b,q\}), (K=\{a,b\}), (T_A=K+p,T_B=K+q). Two common-unpaid V labels remain.
+
+## 2. Original-price crossed two-by-two
+
+Let \(F_A=\{a,p\}\), \(F_B=\{b,q\}\), \(K=\{a,b\}\), \(T_A=K+p\), and \(T_B=K+q\). The remaining two outside labels are common-unpaid. Write \(w\) for an \(A\)-cheapest of those two, and \(z\) for a \(B\)-cheapest (they may be the same physical good). The failed thin tests apply to \(T_A+w\) and \(T_B+z\).
+
+The quick three-whole chooser requires
+\[
+                      (T_A)_B\ \ge\ (r+q)_B
+\]
+rather than merely \((T_A)_B\ge x_B\). To use it, write the two common spares in either order as \(e,f\), set \(P=x+e\), \(Q=r+q+f\), keep \(C:y\) bare, and give \(D\) its greatest whole of \(T_A,P,Q\). The actual native assignments are:
+- \(D:T_A\): give \(A:P,\ B:Q\).
+- \(D:P\): give \(A:T_A,\ B:Q\).
+- \(D:Q\): give \(A:P,\ B:T_A\).
+
+At \(A\), \(P,T_A\) reach \(x_A\). Both \(q,f\) are \(A\)-unpaid leaves, so every \(Q\) two-head is natively capped at \(A\): the two hub pairs are unpaid, and the other pair is outside the hub. Heads of \(T_A\) are likewise outside. At \(B\), \(Q\) contains its paid \(r+q\), and \(T_A\) if assigned to \(B\) pays \(H_B(Q)=(r+q)_B\) by the strengthened gate: both \(r,q\) are more expensive at \(B\) than the common-unpaid \(f\). Each can buy \(P\)'s exposed atoms from the favorite floor. \(C:y\) caps all pure two-heads and exposed atoms; \(D\)'s greatest choice buys every opposing deletion. Mirror the same gate if \((T_B)_A\ge(r+p)_A\).
+
+If neither quick gate holds, we have the exact strict bounds
+\[
+                 (T_A)_B<(r+q)_B,\qquad (T_B)_A<(r+p)_A .
+\]
+No assertion that either side is below the corresponding native \(x\)-price is needed. Because \(T_B\) is a true \(B\) top-three and includes \(a\), \(a_B\ge p_B,w_B\); the paid leaf \(b\) also dominates these two unpaid goods. Consequently the actual three-head is
+\[
+                H_B(T_A+w)=a_B+b_B+\max(p_B,w_B).
+\]
+The failed thin test makes this strictly greater than \((r+q)_B\), while \(a_B+b_B+p_B=(T_A)_B<(r+q)_B\). It follows that \((K+w)_B>(r+q)_B\). The mirror gives \((K+z)_A>(r+p)_A\).
+
+If \(w=z\) physically, \(K+w\) pays \(A\)'s native and also \(B\)'s entire \(r+q\). Apply exactly the earlier quick chooser with \(T=K+w\), \(P=x+p\), \(Q=r+q+e\), where \(e\) is the other common-unpaid label. All three physical packets are disjoint; \(A\) still regards both \(q,e\) as unpaid leaves, and \(B\)'s exact head of \(Q\) is still \(r+q\). Otherwise \(w,z\) are distinct common-unpaid marks, so continue with the original four tests. They use the new strong inequalities on \(K+w,K+z\), not the discarded native underfunding claim.
+
+Fix the SAME Y chooser D for all four tests, C always bare y. Use (F'=x+p) (temporary symbol for this packet, not the market union).
+1. A-funded (U=K+z), B-paid (Q=r+q+w), F'. D may take either F' or U if that receipt buys rival heads; give A the other and B Q. Every X check follows native room, all H_A(Q) native-capped as q,w unpaid, and T pair heads are r-free. C caps both pure two-heads. Therefore if this test fails, (H_D(Q)>\max(F'_D,U_D)). To verify: failure of F' requires (H_D(Q)>F'_D) or (H_D(U)>F'_D); failure of U requires (H_D(Q)>U_D) or (H_D(F')>U_D). If (H_D(U)>F'_D) then U itself already covers H_D(F'), so failure of U forces (H_D(Q)>U_D>F'_D). Otherwise the first failure gave (H_D(Q)>F'_D); if (U_D\ge H_D(Q)), U would pay H_D(F') as well, impossible. This proves the strict conclusion.
+2. B-funded (U'=K+w), B-paid (Q'=r+q+z), F'. D may take either Q' or U', with B the other and A F'. Both B options exact: (U'_B>r_B+q_B=H_B(Q')) (q strictly outranks z, r also), and Q' native buys U' outside two-heads. A pays them and H_A(Q') natively because q,z unpaid; C covers pure2. Following the exact same two-loser argument, failure implies (H_D(F')>\max(Q'_D,U'_D)).
+3–4. Mirror X roles: packet (F''=x+q) belongs B when not chosen at D. Exchange p,q and z,w. Failures now imply (H_D(r+p+z)>x_D+q_D) and (\max_D(x,q)>(r+p+w)_D).
+
+All four cannot fail. Drop D subscripts. Test 2 gives max(x,p)>r+q+z≥q and test 4 gives max(x,q)>r+p+w≥p. Hence x>max(p,q). Thus (x>r+q+z) and (x>r+p+w). Since H(r+q+w)>x+p, its head is mixed with w (raw r+q<x), so (\max(r,q)+w>x+p\ge(r+q)+z+p), forcing w>z+p. Symmetrically the H(r+p+z) test forces z>w+q. Nonnegative p,q contradict. Therefore at least one literal layout is EFX.
+
+This finishes the final funded outside3 situation, so assume native cap3 on all of V everywhere.
+
+## 3. Outside-four native caps and endgame
+
+For any physical quartet U in V that funds a Y, if it omits a paid leaf of either X, give U and its disjoint rq to their two opposite-clan funders, the other two native anchors with at most one pad; all four-head deletion comparisons are bought by established native outside3. For U funded at X I, the same if it omits a mate-paid leaf q: give I U,J rq, one Y bare y, other Y foreign x+sole spare. If foreign Y owes a rival head, give it that entire packet of its greatest actual strict veto (H(U) or an exposed rq atom); old X owner takes native x+spare. All actual U heads are native3-capped, exposed atoms paid natively or by greatest veto, and the new Y pays all heads via this veto. If U instead contains all mate leaves but omits an own paid leaf, replace any mate leaf in U by the omitted strictly dearer own leaf; still native-funded and now omits a mate-paid leaf.
+
+Thus any remaining potentially funded U equals F itself and requires |F|=4. Every other outside quartet is native-capped at every row. For each q∈F use the complementary five-bag chooser E=r+q and M=V-q; all actual H(M) omit q and are capped (this is the easy bare-anchors choice from the wider outside-four argument: the M owner covers the two E atoms, the E owner covers the already native-capped M heads, and the other two rows keep native anchors bare). On failure, \(M_i<\max_i(r,q)\) for every row and q. At each row choose q cheapest in F; (M) includes another leaf at least as pricey as q. Therefore (r_i>\operatorname{Top}_{3,i}(F)+(V-F)_i). With z,w common-unpaid and any funded F at row I, give that whole F to I, (r+z+w) to any opposite-clan row, and both mates their own native anchors bare. The r-holder buys H(F) from its r, every native guard buys H(F) from native cap3, and H(r+z+w) is capped from all those native floors since z,w unpaid at each X and Y cap pure2 globally. This is EFX even when F just reaches native. Thus all outside quartets natively capped.
+
+Finally the original-price [same-hub outside-four endgame](two-clans-same-hub-outside-four-endgame.md) (all four outside cap, |paid leaf union|≥4) closes. It applies to exact weak edges: complementary inequalities are strict **failures** of weak affordability, required funded paid pair receipts are weak, common unpaid leaves strictly cap r+leaf, and every strict leaf-rank comparison needed is between an exact paid and an exact unpaid leaf or follows its derived strict complement bound. Physical zero deletions stay in all head maxima. This completes the whole empty-Y disjoint weak leaf case with both markets at least two.

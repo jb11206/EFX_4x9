@@ -1,0 +1,20 @@
+# Five low goods: complete two-source three-plus-one layout
+
+Consider four rows with finite nonnegative additive prices. Four distinct physical base goods weakly dominate each of five other physical goods at every observer. In a partial EFX allocation there is one base per row; four of the five lower goods are assigned, and the allocation is Pareto-maximal over such partial EFX allocations. Allow base ownership to vary in that maximization. Suppose precisely two rows are strict whole-envy sources, with old packets
+\[
+S:C+A,\qquad T:D+t,
+\]
+where \(A\) consists of three physical lower goods and \(t\) is one other lower good. The two nonsources hold bare bases \(F,G\), and \(v\) is the unassigned lower good. Then a complete EFX allocation exists at the original prices. No restriction is imposed on the relative prices of the five lower goods.
+
+A strict envy cycle would rotate unchanged bundles and produce a strict improvement, so the old graph is acyclic and every row is reachable from a source. The old source wholes \(C+A,D+t\) are paid by every row. Preparatory improvements that use fewer than four lower goods can be brought back to exact count four by the [receipt-preserving restoration](five-low-tail-four-used-restoration.md).
+
+1. If any old receipt fails \(C+v\), use the [hard-layout theorem](five-low-tail-hard-three-one-complete.md). Henceforth every old receipt pays \(C+v\).
+2. If no old receipt fails \(D+v\), append \(v\) to \(D+t\). Its maximum deletion price is the greater of \(D+t\) and \(D+v\), since the base dominates each lower good. If that test fails at a nonsource, use the [complete nonsource-veto theorem](five-low-tail-nohard-nonsource-d-veto-complete.md). It includes both distinct and shared source reachability, and allows any additional permissible arcs.
+3. Otherwise only \(S\) can strictly veto \(D+v\). The row \(T\) cannot: it could replace \(t\) by \(v\), keeping the same literal head, exact count four, and strictly improving. If both nonsources are reachable from \(T\), use the [in-cone theorem](five-low-tail-nohard-three-one-in-cone-complete.md). If both are reachable from \(S\), use the [both-\(S\)-reachable theorem](five-low-tail-nohard-s-d-veto-both-s-reachable.md).
+4. In the remaining topology one nonsource \(J\) is reachable only from \(S\) and the other \(I\) only from \(T\). No arc between the two nonsources can occur: it would put its endpoint in the other source's reach. The only arcs are therefore \(S\to J,T\to I\). If \(J\)'s bare receipt buys \(C+t\), use the [paid disjoint theorem](five-low-tail-nohard-three-one-disjoint-paid-plain-complete.md). Otherwise try the \(C\) append. If it fails, a minimum-depth strict \(C\) witness, of the form \(C+v+\) an actual subset of \(A\), cannot be \(S\)-reachable: its actual heads are old-paid, so spending it on the strict path and restoring from at most four strictly improves while keeping \(D+t\). Thus either \(I\) has a minimum witness, covered by [the nonsource minimum proof](five-low-tail-nohard-sole-s-disjoint-unpaid-i-minimum.md), or only \(T\) has one, covered by [the source minimum proof](five-low-tail-nohard-sole-s-disjoint-unpaid-t-minimum.md).
+
+Every deletion in the cited branches removes a physical good, including one worth zero. This resolves the stated two-source \(3+1\) layout, not the other layouts at a five-low optimum and not arbitrary four-agent nine-good valuations.
+
+## Consequence for the occupancy \(3+1\), without specifying the sources
+
+If a strict source is bare, append the free good there. Its new maximum actual deletion head is its old bare base, which no rival strictly envied as a whole; the source's own receipt weakly increases. If the graph has a unique source, use the [unique-source theorem](five-low-tail-four-used-restoration.md). Otherwise, when neither rule applies, there are at least two sources and none is bare. A \(3+1\) occupancy has only two nonbare packets, so their owners are exactly the two sources. Apply the theorem above. Thus every \(3+1\) occupancy, and every \(4+0\) occupancy by the same bare-or-unique-source split, is covered under this common-low-tier hypothesis.

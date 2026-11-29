@@ -1,0 +1,35 @@
+# Complete 2+2 favorite case
+
+**Theorem.** Let four agents have finite nonnegative additive valuations on nine physical goods. Select a favorite good at each row, using the same fixed order for ties. If the favorite multiplicities are \(2+2\), there is a complete EFX allocation with every physical one-good deletion tested, even when that good is worth zero to the observer.
+
+Write the distinct selected favorites as \(x,y\), and call their two groups \(X,Y\). A *pure* packet avoids \(x,y\); a pure pair is *paid* at a row if its value is at least that row's native favorite. A group's support is the union of the pure pairs paid at its two rows. A *staffed* matching uses physically disjoint paid pure pairs at two distinct rows of one group.
+
+## Reduce to a strict paid graph
+
+Increase only each designated native favorite at its own row by a positive \(\epsilon\) below every positive original strict pure-pair surplus. The physical favorites are now strict, and paid pure pairs are exactly the old strict pairs. Thus weak and strict paid support coincide on the perturbed input. All perturbations stay nonnegative. The proof below works for each sufficiently small such \(\epsilon\). Among the finitely many complete physical allocations, one repeats along a subsequence tending to zero. All its literal EFX inequalities are continuous and survive, including those obtained by deleting observer-zero goods. Any additional native perturbation in a component stays within that component's own limit and is not used to assume that an equality witness persists.
+
+## When disjoint paid pairs exist
+
+1. **Opposite groups pay disjoint pure pairs.** Give those pairs to their actual funders. Give the two other agents their native favorites with one distinct spare pad each. These are four funded pairs on eight physical goods. Apply [the four-funded-pair completion](four-paired-floors-complete.md). Below assume there are no opposite disjoint paid pairs.
+2. **Both group supports contain a disjoint matching.** Apply [the two-group disjoint-matching theorem](two-clans-both-disjoint-pair-markets-complete.md). In its crossing rectangle the two raw partitions into pairs have the same sum, forcing two distinct actual witnesses in each group under the no-opposite-disjoint condition.
+3. **Only one group has a staffed matching.** Choose any Pareto-maximal funded disjoint pair assignment to its two distinct rows. If both margins over their own native favorite cover the greatest exterior good, use [the two-high proof](two-clans-staffed-both-high-native-margins.md). If just one does, use [the one-high proof](two-clans-staffed-one-high-native-margin.md). Otherwise both margins are low. Each row weakly preferring its own raw pair gives [the own-bank proof](two-clans-staffed-two-low-margins-own-bank.md). If a row strictly prefers its mate's raw pair, the other row cannot also strictly prefer an exchange by Pareto maximality; use [the mate-preference proof](two-clans-staffed-two-low-margins-preferred-mate.md).
+4. **No staffed matching, but one row pays two disjoint pure pairs.** That row is unique. Indeed, if it pays disjoint \(E,F\), any pair at any other row must meet both (otherwise there is opposite disjointness or staffing). Two disjoint such transversals would partition \(E+F\) and together pay at least twice that row's native. But both raw \(E,F\) cost strictly below native at that row, being disjoint from the original row's companion pair. This contradicts additivity. Use [the sole internally matched proof](two-clans-sole-internally-matched-complete.md).
+
+Hence the only remaining geometry is that every two edges in the global support intersect. If there are no edges, use [the all-pure-pair-cap proof](two-clans-all-pure-pair-caps-complete.md). Otherwise the global support is a star or the full three edges of a physical triangle. To see this, take two different edges sharing a center. An edge missing the center must join their other endpoints, after which there can be no fourth edge. An individual edge is also a star.
+
+## Both group supports are nonempty
+
+**A common paid edge \(E\).** Put \(M\) equal to its five pure complementary goods. No pair within \(M\) is paid, since it misses \(E\). If any row pays some triple of \(M\), give it that triple and give \(E\) to a paid owner in the other group. Give their two mates their native favorites, each with one of the two leftover physical goods. All receipts are funded, and the only larger-than-atomic heads are pairs inside \(M\); therefore this is EFX. In a surviving input all rows cap \(M\)-triples. The same argument applies to a paid \(M\)-quartet, using the just-established triple cap and giving the single leftover good to one of the two mates. Thus every native buys every head of \(M\).
+
+If a row buys both atoms of \(E\) from \(M\) whole, give it \(M\), give \(E\) to a paid owner in the opposite group, and give their two mates the two native favorites bare. The \(E\) owner and both bare observers buy every \(M\) head from native, and the \(M\) owner covers the \(E\) atoms. Otherwise the greater atom of \(E\) at each row strictly exceeds \(M\) whole. Use [the dominant two-mark scalar proof](two-clans-dominant-two-mark-scalar-complete.md), with the two physical atoms of \(E\) as its extra bases.
+
+**No common paid edge.** A full triangle has a \(2+1\) split of physical edges between the groups; use [the zero-common triangle proof](two-clans-zero-common-triangle-complete.md). In the star case the two groups' sets of paid leaves are disjoint; use [the disjoint-support star proof](two-clans-nonempty-opposite-disjoint-star.md). That proof normalizes to the same dominant two-mark argument only after the requisite five-good cap and complement tests.
+
+## Exactly one group support is empty
+
+If only one row has any paid pair, apply [the one-defective-row theorem](two-clans-one-defective-row-complete.md). Otherwise both rows of the nonempty group have paid pairs.
+
+- **Full triangle:** If these rows share a paid edge, use [the shared-edge triangle proof](two-clans-empty-opposite-shared-triangle-edge.md). If not, their supports partition the triangle as \(2+1\), and the [same-group triangle proof](two-clans-same-clan-two-plus-one-triangle-complete.md) applies.
+- **Star:** A leaf paid by both rows gives [the shared-leaf proof](two-clans-empty-opposite-shared-star.md). For disjoint leaf sets use [the two multi-leaf markets](two-clans-empty-opposite-disjoint-multi-star.md) when both sets have size at least two, or [one singleton and one large market](two-clans-empty-opposite-singleton-large-star.md) for sizes \(1\) and at least \(3\). The remaining sizes \((1,1)\) and \((2,1)\) are the [distinct overlapping pair proof](two-clans-same-clan-distinct-overlap-complete.md) and the [distinct-leaf \(2+1\) proof](two-clans-same-clan-two-plus-one-distinct-hub-complete.md), respectively.
+
+All routes use literal physical exchanges or the exact scalar-to-literal transfer, not the separate four-agent existence proofs. The strict-support cases exhaust the perturbed inputs, and the finite limit proves the original theorem.

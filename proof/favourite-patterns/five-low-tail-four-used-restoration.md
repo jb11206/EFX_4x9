@@ -1,0 +1,38 @@
+# Five low tails on four fixed high bases: universal four-used restoration and all unique-source completions
+
+Four agents hold four disjoint nonempty fixed physical bases; ownership may change. Each base atom at every observer weakly dominates every one of five physical final tails. Utilities are finite, nonnegative and additive, and EFX means every physical one-good deletion, including zero-valued labels. Then:
+
+1. From any partial literal EFX state using at most three of the five finals, there exists a literal EFX state using exactly four and weakly retaining every row's original receipt.
+2. At a Pareto-maximal exactly-four-used literal EFX state, a unique source always allows complete literal EFX, irrespective of how many of the four used tails it holds.
+
+In the 4×9 common-top-four application the four bases are bare physical marks and the five lows are all remaining goods. A zero-used seed is then any assignment of the four bare marks: no opponent's positive head is exposed. No common ranking of the five lows or sum condition is imposed. This note uses neither another 4×9 proof nor the completed four-tail theorem.
+
+## Literal heads and a reusable minimal reset
+
+After appending a nonempty physical set Z of final labels to B, its largest actual deletion head is \(B+\operatorname{Top}_{|Z|-1}(Z)\): a cheapest final is weakly cheaper than every base atom. The unpadded base head is merely its own literal old head. Strict envy cycles rotate intact physical packets, increasing moved receipts and leaving literal-head constraints unchanged. At any retained receipt maximum the strict envy graph is therefore a DAG, every vertex reachable from some source; sources are unenvied in their physical whole.
+
+Let a source's physical packet be \(B+A\) with \(j=|A|\ge1\) old attached finals, and let v be a free final. If adding v fails, its failed actual head has form \(B+v+Z\) for a \((j-1)\)-subset Z of A, because \(B+A\) is unenvied. Let d be the least size of an A-subset Z for which some row strictly wants \(B+v+Z\) above its old receipt. Then \(0\le d\le j-1\). Choose such a minimal witness and its vetoing row. The desired packet \(B+v+Z\) has all its literal heads old-paid: dropping v leaves \(B+Z\le B+A\), dropping any original leaves a smaller-depth \(B+v+Z'\), and dropping a base atom cannot be worse than dropping a cheapest final. If the vetoer is reachable from the source, send it this physical packet, release \(A\setminus Z\), and shift the old physical packets backwards along the strict path. Every moved row strictly improves. The one modified packet has at most j attached finals now and all other physical heads are unchanged. A length-zero path (source itself as vetoer) is allowed.
+
+For later double-source use, two such desired replacements employing **distinct free physical labels** can be sent simultaneously along disjoint opposite-source paths; their retained subsets come from disjoint old tail sets, and both new literal invoices are already old-paid.
+
+## Four-used restoration from any smaller seed
+
+Among all literal EFX states with at most three used finals that retain every receipt of the supplied seed, maximize total receipts, then used count. This finite family is nonempty. A source with no attached final can append any free tail, since its physical whole is unenvied and the new head equals that whole; if the result still has at most three used, it contradicts the lex maximum even if the added tail is zero, and otherwise gives four used. So assume every source has at least one attached final. There are at most three sources and at least two distinct free finals.
+
+**One source.** Try one free final there. If the append succeeds, the count grows or reaches four. If it fails, its minimal reset witness is source-reachable, and the strict path reset above uses no more tails than before and increases receipts, contradiction.
+
+**Two sources.** Select different free finals for the two sources. If either append succeeds, the count grows or reaches four. Otherwise select a minimal reset witness for each. Any own-source-reachable witness strictly improves within the retained family. If neither is own-source-reachable, each is reachable from the other source (a DAG with just two sources). The two strict paths from each source to the other's vetoer are disjoint: if they intersect, one source can follow the other path's remaining segment to its own forbidden witness. Rotate both paths with the selected two terminal replacements. They use different free finals, keep at most the old tail count, and preserve all literal heads as checked above. Their path gains contradict maximality.
+
+**Three sources.** There are exactly three used finals, one on each source, and the only fourth row i has a bare (no attached final) physical packet. Fix one free final v. If any source can append it, done. A veto to a source B+s asks strictly for physical B+v because old whole B+s is unenvied. Such a veto cannot be its own-source-reachable: a one-slot switch preserves the raw head B and strictly improves. Also every source owner values its own old final at least v in its own row, by direct one-slot maximality.
+
+Create a directed dependency among the three source owners, from an owner that vetoes another's append to that other owner. Whenever a source owner vetoes another, it strictly prefers that other physical base to its own: it could take it with its own old suffix that is weakly dearer than v. Hence this owner-only dependency is acyclic; a directed cycle could cyclically exchange physical bases retaining each row's old suffix, with all the same raw base heads and strict receipt improvement.
+
+Choose a source a that reaches i (necessarily a direct arrow). Then i cannot veto a's append. Follow source owner vetoers backwards on that dependency, starting at a, as long as i does not veto the current target. Every failed append has some vetoer, and the dependency is acyclic, so the chain ends at a source k vetoed by i. Give a the old physical i packet, each successive source on the backwards chain the preceding old physical base with **its own** old attached tail, and i the final source's physical base with v. Release a's old attached tail. The first move strictly gains by its old envy arrow, every internal source move strictly gains by its veto/base comparison and own old suffix, and i strictly gains by its terminal veto. Each changed padded base is still singly padded, so all raw head invoices are unchanged; the bare base travels intact. Exactly three tails are used. This is another contradiction.
+
+There is no remaining source shape. Thus an applicable append or recut yields four used while retaining the supplied vector, proving statement 1.
+
+## Complete any four-used unique-source state
+
+Now start at a Pareto-maximal exactly-four-used state with just one source. If it is bare, append the fifth directly. Otherwise suppose it holds j≥1 old finals. If appending the fifth works, complete. If it fails, use the minimal-depth reset above; its witness is reachable from the sole source, and the reset strictly improves, retaining the other physical packets and their tails. Its used count is at most four. If exactly four, it contradicts the original four-used maximality directly. If fewer, apply statement 1 to restore four without losing this strict Pareto gain, again a contradiction. Hence every four-used unique-source state completes.
+
+This covers all allocations of the old four tails at a sole source, not only the previous fourfold-source special case. The remaining five-tail question consists of multiple sources at four used (unless some source has zero attached finals, allowing immediate append).

@@ -1,0 +1,36 @@
+# Final indirect sole-unsafe-C closure (original prices)
+
+[Reading order and complete statement](local-entry.md). This chapter preserves the algebra and exact physical reallocations. Where a preliminary paragraph records an unresolved price case, use the terminal resolution indicated in the reading order; preliminary sufficient conditions are not hypotheses of the final theorem.
+
+
+Use exact normal form and literal spend rules from [local max unsafe indirect c cash](08-indirect-unsafe-c-entrance.md) and `...-continuation.md`. A:T=mrs, B:P=pq, D:Q=ab, C:e, free x, only unsafe old C wants V=m+x above e. Strict path B→D→C but not B→C, D sole e-deficient. Actual A p+x, first real B p+r>old Q_B>P_B, r B-dearer, both initial append pads q,s truly withheld at B (else earlier all C native/append paths close), B-dearer Q mark a. Then a+q and a+s both actual above p+r, B:U=a+r paid. F=P+b+s and C:V,D/A:e,B:U all actual F2 paid. All F3 strictly below e at A/D and paid by old D Q. At A p+x real e, p>m,r,s; q,r,s<x, x≤r+s; p+r,p+s,a+r,a+s<e so p,a<m+min(r,s)<m+x. At B a>p>m+s, r>q≥x, r≥s>b, x≤p, and a+b raw Q <p+r. At C p,q<m, r+s<x, all pairs within Q+q+s below e, also m+b,m+q,m+s<e. At D original Q pays all Pmark+x and Tmark+x, and p+r (strict actual D:p+r would improve with A:e,B:old Q,C:V), so D:e also buys these mixed heads.
+
+## Last B width omission p
+
+All B E>U with E=F minus other labels were completed in continuation. For remaining E=q+b+s>U, if E at B and V at C pay H(a+r+p), use earlier A whole chooser. If C actually wants a+r or a+p above V, its a+m is paid (m≥r,p at C). Full A:p+r+x,B:E,C:a+m,D:e. A native p+x, literal E heads paid from A:e/C:V/D:e, C pays A heads p+x old, r+x≤V and p+r≤V. B pays A p+r from R old, p+x old P, r+x≤U because x≤a at B. D old Q paid those, all pair atoms safe. No C fee left.
+
+Otherwise if B:E fails H(a+r+p), its only real objection is a+p>E, hence p_B>r_B. Fix B:L=a+p, C:V, K={r,q,b,s}. Continuation shows B L pays every K3 and C V buys all K2; A/D:e tested K2/K3 from exact spends with B L,C V, other bare e. If C has genuine K3 E', choose C max, omitted t≤s_C≤m_C,x_C, and A whole chooses E' vs m+x+t, C other. Both C options pay opposite literal heads; B L guards H(E') and H(m+x+t) by earlier rank; D:e proper head fees exactly paid under C:E' and B:L with A:e, all paid. Crucially A's max buys exposed p,a because p_A,a_A<m_A+x_A by p+s,a+s<e and r_A<x_A. If C has no K3 fee, use A:K,B:L,C:V,D:e when K_A≥max(a_A,p_A) (K_A≥r+s≥x, p>m). Otherwise A:L,B:K,C:V,D:e: A L≥max(a,p)>K_A buys all K heads and exposed m,x, while B K retains its actual paid E=q+b+s and hence local h. C and D width paid already. Thus **all B F3 widths fully excluded/closed**. From now on U_B buys H_B(F), in particular p+q+s≤a+r.
+
+## Last C F3, initially omitting p
+
+Continuation already closes all if C's greatest F3 E>V has any other omission, or if B pays m+p from U. Here E=q+b+s at C, M=m+p>U genuinely at B. At B m>r, and from a+s>p+r, m+p>a+r,
+`m-r>a-p>r-s` and `p>m+s>2r`.
+B's true local peak a (a>p>m>r≥s,q,b,x). At C E buys a+r because a+b<e<E gives a<q+s and a+r<q+s+r<q+x≤e<E. It buys r+x≤V. Thus E only might owe a+x from Z=a+r+x.
+
+If E buys a+x, A whole chooses **M or Z**, B other, C:E,D:e. B accepts M (true >U, buys H(Z) since x≤a,r at B) or Z≥U (buys H(M) atom heads); both pay H(E) from F2. C E buys H_Z and M atoms (e). D:e H_Z forced by any actual head spend D as paid pair, A:e,B:M,C:E, literal E F2 checked at all opponents, D gains e. A chooser buys other H, and buys H(E) because each E pair W extends with physical p to an F3 strictly below e_A≤m+r+s, so W_A<m_A+r_A+s_A−p_A<m_A+p_A=M_A (p_A>r_A,s_A). Full. Hence take actual S=a+x>E at C.
+
+## Actual C S=a+x>E: stable and live K3 with K={b,r,q,s}
+
+At C a>m since a+x>E>m+x, and b>r because q+b+s>m+x, r+s<x, q<m. B:M and B:S physical a+x both buy ALL K3 at B: greatest r+q+s≤a+2r−p<a because p+q+s≤a+r and p>2r. B S thus reaches h=a. C:S buys K2 unless b+r (non-b pairs r+q/r+s/q+s paid by old V; b+q/b+s below e). If genuine b+r>S, final section below. Otherwise A/D:e tested K2 by actual fees with C:S,B:M and other e. Their K3 also forced: each literal actual fee triple, other e, C:S,B:M, valid EFX8 with K2 tested, D newly funded.
+
+If C:S buys all H(K), then C:K also e-native since K contains genuine C E=q+b+s. If K_A≥max(a_A,p_A), give A:K,B:M,C:S,D:e (K includes r+s≥x and p>m). If K_A<p_A, then p_A>r_A+s_A and A:M≥e. Full A:M,B:S,C:K,D:e; B S has native a and all needed K3 at B, A/D e K3 tested, C local e. Otherwise K_A≥p_A but <a_A, full A:S,B:M,C:K,D:e: A:S≥a>whole K and pays m,p; B/D K3 as above. This argument does not require a_C≥b_C.
+ 
+If C:S truly wants a K3 E', choose greatest physical such C triple, omitted t. Set W=S+t. Then t_C≤s_C≤m_C<a_C and <x_C so H_C(W)=S; C E' buys H(W) and C W buys H(E') from S K2. B:M buys both actual heads by rank: B K2 from B width, and a+x/a+t≤a+r<U or equal, x+t≤a+r (x≤q<r and t∈K at B at most r; if t=r then x≤a). A/D:e H(E') paid by K2; each actual H(W) fee forced as paid pure pair with C:E',B:M, other e, all literal E' K2 paid, D newly. Let A whole choose E'/W, C other, B:M,D:e if A max covers p_A (>m_A). If max<p_A, then A:M≥e: when t=r or s, W at A contains x+t, and p_A<m_A+t_A ⇒ m_A>x_A; when t=b or q, E' contains r+s and p_A>r+s. In both A M e. Now keep A:M,D:e, let B whole choose E'/W, C other. B max≥a_B because W contains physical a, its true h and greater than m,p, and buys opponent heads by whole. A/D tested e heads, C either option accepts. Full.
+
+## If C really wants T'={b,r} above a+x
+
+This is the only K2 fee in last section. From b+r>a+x>E=q+b+s, r_C>q_C+s_C, and E greatest F3 omitted p gives p_C≤min(q_C,b_C,s_C). Set B:N=a+m (strongly e since m_B>r_B), C:T' (genuine e), D:e, leave A W'=p+x+q+s. At A W' contains true p+x e. B N pays H(W'): p+x+q≤a+r−s+x<a+m from p+q+s≤a+r and m>2r−s≥r−s+x, other literal triples ≤p+q+s or same bound. At C the top W' three-head is X=x+q+s (p≤q,s and q,s<x). If C T' pays it, full A:W',B:N,C:T',D:e: force A/D e W'2 first via actual paid pair with B:N,C:T',other e, and then D e W'3 due all tested literal W'2 at A/B/C (B/C buy heads, hence pairs). True D spends bring new e. Full.
+
+If C truly asks X above T', let A whole choose X vs Y={p,b,r}, C other, B:N,D:e. At A max≥Y_A≥p_A+r_A>m_A+r_A>a_A and pays m_A as well, thus B exposed a,m safe. C accepts X (price>T'=b+r; p_C≤b_C,r_C so (H_C(Y)=b+r)) or Y (contains T', buys X heads: q+x old reached P safe, x+s≤V, q+s below e). At B N buys H(X) from original P/T+x (x+q old P, x+s old safe, q+s≤p+q), and H(Y) since p<a,b<a and m>r, so p+b,p+r,b+r≤a+r or old raw P/Q caps. A/D e H(X) can spend true paid pure pair, other e, B:N,C:T', all e and D newly. D:e H(Y) forced by exact real paid D pair, A:e,B:N,C:X (actual true C triple), all H(X) pair guards already checked, improving eight. Hence A chooser full. All original prices, no fixed second-peak order, no omitted zero deletions.
+
+This exhausts last indirect hard B-only width case, hence **entire two-source indirect sole unsafe C** with local-max bare-e 7/8 entrance is complete. Together with previous complete direct C, direct/indirect unsafe D, safe T and nonsource/unique T, only three-source unsafe at another pure source and arbitrary no-entry remain in the whole all-shared project.

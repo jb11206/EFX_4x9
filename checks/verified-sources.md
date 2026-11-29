@@ -23,4 +23,4 @@ EFX4x9.complete_efx_four_agents_nine_goods   [propext, Classical.choice, Quot.so
 EFX4x9.efx_exists_4x9                        [propext, Classical.choice, Quot.sound]
 ~~~
 
-No successful end-to-end check of route III is implied by this table.
+The separate [favourite-pattern endpoint audit](favourite-patterns-axioms.md) records the third proof's checks.

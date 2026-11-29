@@ -1,0 +1,29 @@
+# Complete no-hard unpaid-bare-P crossed 3+1, exact disjoint arcs
+
+Four bare marks C,D,F,G weakly dominate five physical low finals at every observer. At a fixed-base exactly-four-used Pareto maximum the old packets are \(S:C+A,T:D+t,I:F,J:G\), v free, A three originals; the strict graph is exactly S→J,T→I. All old buy C+v, J strictly desires \(E=D+v\), and S prospective G fails \(P=C+t\). Then a complete literal EFX allocation exists. No minimum-depth witness shape or price alignment is assumed in this conclusion.
+
+If C can accept v, done. Otherwise take a global minimum-depth actual C+v+subset witness; its depth is one or two and its actual C-small heads are old-paid by minimality. It cannot be S-reachable by strict opposite restoration while keeping D+t. Thus T or I attains the minimum. If the minimum is attained at I, use [the nonsource proof](five-low-tail-nohard-three-one-crossed-unpaid-ct.md) (all depths). If attained at T at global depth two, use [the source depth-two proof](five-low-tail-nohard-crossed-unpaid-source-depth-two.md). The remaining source-T global depth-one case is closed below.
+
+## Depth one: exact old budgets
+
+Let p be T-native among originals, so \(L=C+v+p\) strictly exceeds old T D+t, q,r other originals. If I also has any depth-one witness, use the nonsource theorem, so assume I F buys every C+v+original. S/J old buy every C+v+original because an S-reachable depth-one desire could receive its C double along S, restore four from three while retaining D+t, contradiction. Raw C,D and original C+A,D+t are old-paid; I/J sinks, S buys F and desires G; T buys G and desires F. Thus old I F and prospective T F buy raw G and all original/source prices. S \(P_S>G_S>(C+A)_S\) forces \(t_S>\sum A_S\ge v_S\), and at T \(t_T>\max(A\cup\{v\})_T\), or give S:P and T:D+that weakly retaining original, three/two-used raw-head restoration contradiction.
+
+Old I/T buy every D+original via desired T-path D single opposite S:P; the physical C and D heads raw, restore four from two. J old buys D+q,D+r via a desired D single along S, opposite T's actual L (disjoint pads), and restore from three; literal C+v,C+p and D all old-paid. S old buys both D+q,D+r from t_S dominance. S/J old buy each D+physical pair from {t,q,r} via the same crossing opposite source T:L, exactly four; its D+single head and C atoms are old paid. Also old I/T buy the pure D+q+r: otherwise cross S:P and actual desired D+q+r along T, three used, raw C and D+max(q,r) paid throughout from the forced D singles, then [restore](five-low-tail-four-used-restoration.md) without losing receipts.
+
+Write \(W=D+t+q+r\). The preceding budgets show S's G and J's old G buy H(W). If **I's F and T at L** both buy H(W), let J whole-choose L/W, T other, S G and I F bare. T when W retains D+t and buys H(L) old (no hard and old Cp); when L buys H(W) by cutoff; J pays by whole choice. Both F and G are bare, and so expose zero here. Thus complete.
+
+If I F buys H(W) but T L fails it, the failed term at T is \(B=D+t+m\) for some m∈{q,r}, since t_T dominates both. Let n be other, \(L'=C+v+p+n\). T's B strictly exceeds L, so pays H(L') because p T-native and C+p+n old. T L' retains the L gain and buys D+t,D+m old. J has no raw F or G obligation while both are bare, and has a valid orientation: if J B pays H(L') give J B,T L', else J L' strictly exceeds its B and thus pays H(B), with T B. I F buys H(L') from the no-witness-at-I premise and Dsmall from old; S G buys both old. Complete.
+
+## An I D-head veto and the three-packet switch
+
+It remains I old F failing H(W). Its failed term must be \(B=D+t+m\) for one of q,r (pure D+q+r was forced); n other. Hence I strictly wants physical B above F. If T's prospective F buys L at its row, use the already proved guarded-depth-one algorithm in the depth2/source note (its only conditions are this and I F buying every C+v+original). Otherwise **T wants L above even its prospective F**, and we now hold two simultaneous disjoint strict desires \(T:L=C+v+p,\ I:B=D+t+m\). Exactly one physical final n remains.
+
+Keep S:G bare. First try \(J:F+n,\ T:L,\ I:B\). T's desired L pays the D actual head (equal D+t at T since t_T>m_T) and raw F through its gain above F; I's desired B pays C+max(v,p) old and raw F by its gain; S G pays both literal heads C+max(v,p),D+max(t,m) and raw F from old. If J F+n buys both small heads, done.
+
+Otherwise let J receive its greater whole of L or B. That value exceeds F_J+n_J since the proposed F+n failed one actual head and each actual head is at most the corresponding whole. Thus J buys exposed raw F and the other actual small head. Give bare-F-plus-n to the displaced right row, leaving the other strict desired packet at its right owner:
+- J receives L: T receives F+n and pays the D head D+t from old D+t budget; I B as before buys the C head and pays raw F from its strict preference.
+- J receives B: I receives F+n and pays the C head C+max(v,p) from old C+A,C+v; T L as before buys the D head and exposed F from its strict preference.
+
+S G stays bare and pays both small heads and raw F old. Exactly all five physical finals are used. This three-packet switch requires no left F price lower bounds, no pair banks at I, and no parameter comparison between the original S/J strict demands.
+
+Thus all no-hard unpaid-bare-P exact crossed cases are complete. Combined with [the paid proof](five-low-tail-nohard-crossed-paid-plain-complete.md) and its both-guard dependency, the whole **no-hard crossed graph with exact S→J and T→I** and a nonsource J D+v veto is complete. Other old graph topologies are not asserted. All literal head checks include ties and physical zero-price deletions.

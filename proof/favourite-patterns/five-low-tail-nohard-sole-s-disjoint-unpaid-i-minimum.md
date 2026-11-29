@@ -1,0 +1,36 @@
+# Sole-S disjoint no-hard 3+1, unpaid J plain P: full nonsource I witness
+
+Four physical marks C,D,F,G weakly dominate each of five physical final lows at every observer. The fixed-base Pareto maximum among EFX states using four finals is \(S:C+A,\ T:D+t,\ I:F,\ J:G\), where A consists of three physical originals, v is free, and the strict graph is exactly S→J and T→I. Everyone’s old receipt buys C+v. S is the sole strict D+v vetoer, and J’s G strictly fails \(P=C+t\). A global minimum-depth C-append witness is attained at nonsource I. Then complete literal EFX exists. No scalar-cut or pair-bank hypothesis is required.
+
+We use [coordinatewise restoration](five-low-tail-four-used-restoration.md) from any fixed-base state using at most three finals, retaining each supplied receipt. All old receipts buy the source wholes C+A,D+t; S buys F and wants G, T buys G and wants F, and both I,J buy all old wholes because they are strict sinks. If a 4-used EFX state strictly improves one old receipt and keeps the others, it contradicts maximality. Every mentioned maximum deletion is of a physical good, including zero prices. A bare mark has head zero; for a nonempty tail set a maximum deletion head is the mark with all but one cheapest tail.
+
+## Minimum witness and forced old literal invoices
+
+The minimum depth must be one. Otherwise every C+v+original is old-paid, so replacing any original strictly cheaper than v at S in place would improve: its new literal C heads are all old-paid. Thus \(v_S\le\min A_S\). But at global depth two an actual \(C+v+p+q\) at I, r omitted, crosses S’s desired D+r against it along T→I (T gets F). This uses exactly four finals disjointly; its literal heads are raw D and smaller C terms already old-paid. Since S wants D+v, it also strictly wants D+r under the just-forced inequality, a contradiction.
+
+Choose p I-native among originals with \(L=C+v+p\) strictly desired at I over its old F, and q,r the other two. Every observer old buys H(L) from C+v and C+A. The following old D budgets follow from literal crosses:
+
+1. All rows pay D+t, and \(t_T>\max(A\cup\{v\})_T\). Otherwise take T:D+f for a distinct f with \(f_T\ge t_T\), J:P (strict gain), S:G (strict gain), I:F. The two assigned tails are t,f; the only positive heads raw C,D are universally old-paid. Restoration contradicts maximality.
+2. T and I buy D+q,D+r. If either wanted one, send it via T’s path opposite J:P via S→J. Two assigned, raw heads only; restore. S and J buy D+q,D+r too. If either wanted one, send it via its S path (length zero allowed for S), opposite I:L via T→I. Three assigned, just H(L) and raw D old-paid; restore.
+3. S and J buy every D+two term among {t,q,r}: cross any such strict desire along its S path opposite I:L via T→I. Exactly four assigned disjointly; H(L) and D+max of the chosen two are old-paid by item 2 and D+t.
+4. T and I buy the pure D+q+r. A strict desire for it along the T path crosses opposite S→J for J:P. Three assigned; raw C and D+max(q,r) are universally old-paid by item 2. Restore to contradict.
+
+Put \(W=D+t+q+r\). Both S’s prospective G and old J G pay H(W) from item 3. Any right-row actual H(W) veto from old I F or prospective T F must be an actual term \(B=D+t+m\) for m one of {q,r}, since the pure D+q+r is paid. At T, prospective F strictly beats old D+t and so retains all old bills. At S, prospective G strictly beats old C+A and retains all old bills. In particular S’s G buys raw F whenever F is explicitly padded; no other exposure of F or G should be presumed.
+
+## Reusable disjoint strict-desire switch
+
+Suppose the two right rows I,T respectively strictly desire two disjoint physical active packets \(X,Y\) above their respective F prices. Here one of X,Y is a C double, and the other a D double. Suppose the opposing physical heads are paid at both F observers and S’s G; exactly one physical low n remains. Then complete with S:G bare. First try J:F+n, keeping the strict right recipients at X,Y. Since their receipts exceed F, they pay exposed raw F and the other actual head from their old F bills. S buys raw F and both small heads. If J:F+n buys the two heads, done. Otherwise J takes its greater whole of X,Y; that whole exceeds its F+n because one actual head was unpaid, and it buys the other active head by choice and exposed raw F from that strict inequality. The displaced right row takes F+n, buying the other active head from its own F budget; the other right row still gains above F and buys its unchanged other head and raw F. Every physical final is placed. No payment of raw G is necessary, as G remains bare.
+
+## Spend the actual D or C invoice
+
+If T’s prospective F fails H(W), select its actual maximal failed \(B=D+t+m\); n the other of q,r. The strict disjoint right desires are I:L and T:B. At both right F prices H(L) is bought from C+v,C+p and H(B) from D+t,D+m. S G buys these and raw F. The switch proves complete.
+
+Assume therefore that T’s F pays H(W). If I’s F also pays H(W), let J whole-choose L or W. If J gets L, give T W and I F; T W retains D+t and buys H(L). If J gets W, give I L and T F; I L strictly improves over F and buys H(W). S G remains bare and pays all actual heads. Both bare marks in this paragraph have zero head.
+
+Suppose I’s F fails H(W), and write \(B=D+t+m=H_I(W)\) for its actual maximum at I, n the other of q,r. If \(L_I\ge B_I\), let J whole-choose L or W; give I the other, T:F,S:G. I on L buys H(W) by cutoff. I on W buys H(L) because \(W_I\ge B_I>F_I\), whose old budget paid H(L). This completes.
+
+It remains \(B_I>L_I>F_I\). Define \(L'=C+v+p+n\). I can take either B or L′: B buys every term of H_I(L′) since C+v+p is L, C+v+n≤L by I-native p, and C+p+n is old-paid. I on L′ buys H_I(B) because \(L'_I\ge L_I>F_I\), which pays D+t,D+m. If T’s F pays H_T(L′), then use bare S:G,T:F and split B/L′ between J and I. Give J B if it pays H_J(L′); otherwise J L′ strictly exceeds B and pays H_J(B), and I takes B. S G pays all the small terms: D+t,D+m old; C+p+n old; and C+v+p,C+v+n old because a strict first-depth C veto anywhere on S’s path could be spent while retaining D+t and restoring from three. T F pays both by the current cutoff/small bills. Bare heads zero.
+
+Finally, if T’s F fails H_T(L′), its actual failed term is \(Y=C+v+a\) with a one of {p,n}: C+p+n was old-paid. Let b be the other of {p,n}. There are once more disjoint strict right desires, I:B and T:Y, with b the spare. At both right F prices H(B) is bought from D+t,D+m and H(Y) from C+v,C+a. S G buys both actual heads and raw F. Apply the same F+b switch. This assigns all five finals and checks every literal head.
+
+Thus actual minimum witness at I is completely covered, including the case that T also has a minimum witness. The [T-only proof](five-low-tail-nohard-sole-s-disjoint-unpaid-t-minimum.md) is needed only when I has none. Combined with both-S-reachable, both-T-reachable, and nonsource-D-veto chapters, this removes the last no-hard two-source 3+1 gap. The [hard 3+1 proof](five-low-tail-hard-three-one-complete.md) is separate.
