@@ -1,6 +1,13 @@
 # Verification evidence
 
-The original, complete Lean scripts for routes I and II passed Lean 4.36.0 at Mathlib revision fc4f59e577feb1a4956671bc04ac18aaaf8cd842. The endpoint types have no assumed EFX-existence theorem or open case callbacks. Each reported the standard axiom set [propext, Classical.choice, Quot.sound].
+The complete scripts for routes I and II passed in their recorded toolchains. The proof-producing commands were run with the following exact versions.
+
+| Route | Lean | Mathlib commit |
+|---|---|---|
+| I. Funded receipts | 4.36.0 | `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` |
+| II. Bounded charity | 4.37.0-rc1, Lean commit `0b77e12952ad39077d80d8bd6b66d601f225c321` | `2dc7c52a612156bc7b283c0c429483a9529a5d29` |
+
+The endpoint types have no assumed EFX-existence theorem or open case callbacks. Each reported the standard axioms `propext`, `Classical.choice`, and `Quot.sound`. The bounded-charity verification is not evidence of a successful 4.36.0 replay.
 
 | Source in this archive | SHA-256 | Relation to checked input |
 |---|---|---|
