@@ -1,0 +1,10 @@
+Original Lean 4.36.0 audit output, at Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842.
+Only the four final axiom reports are reproduced. See verified-sources.md for the source relationship.
+
+[FundedCut]
+'EFX4x9.efx_n4_m9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFX4x9.efx_four_agents_nine_goods' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[BoundedCharity]
+'EFX4x9.complete_efx_four_agents_nine_goods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFX4x9.efx_exists_4x9' depends on axioms: [propext, Classical.choice, Quot.sound]
