@@ -1,0 +1,89 @@
+name: Lean verification
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/verify.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Install elan
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --proto '=https' --tlsv1.2 -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Record source and dependency pins
+        shell: bash
+        run: |
+          set -euo pipefail
+          {
+            printf 'Commit: %s\nUTC: %s\n' "$GITHUB_SHA" "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            sha256sum lean/FundedCut.lean lean/BoundedCharity.lean lake-manifest.json checks/bounded-charity-env/lake-manifest.json
+          } | tee "$RUNNER_TEMP/environment.log"
+          {
+            echo '## Source record'
+            echo
+            sed 's/^/    /' "$RUNNER_TEMP/environment.log"
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Route I and Route III (Lean 4.36.0)
+        shell: bash
+        run: |
+          set -euo pipefail
+          elan toolchain install leanprover/lean4:v4.36.0
+          lake exe cache get
+          lake env lean --version | tee "$RUNNER_TEMP/version-436.log"
+          lake env lean lean/FundedCut.lean | tee "$RUNNER_TEMP/funded.log"
+          python3 - "$RUNNER_TEMP/funded.log" <<'PY'
+          import pathlib, re, sys
+          output = pathlib.Path(sys.argv[1]).read_text()
+          allowed = {"propext", "Classical.choice", "Quot.sound"}
+          for name in ("EFX4x9.efx_n4_m9", "EFX4x9.efx_four_agents_nine_goods"):
+              matches = re.findall(r"'" + re.escape(name) + r"' depends on axioms:\s*\[([^]]*)\]", output)
+              if len(matches) != 1 or set(a.strip() for a in matches[0].split(",")) != allowed:
+                  raise SystemExit("Missing or unexpected axioms: " + name)
+          PY
+          lake env python3 scripts/check-favourite-patterns.py | tee "$RUNNER_TEMP/favourite.log"
+          {
+            echo '## Routes I and III passed'
+            echo
+            sed 's/^/    /' "$RUNNER_TEMP/version-436.log"
+            grep -F 'depends on axioms:' "$RUNNER_TEMP/funded.log" | sed 's/^/    /'
+            grep -F 'depends on axioms:' "$RUNNER_TEMP/favourite.log" | sed 's/^/    /'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Route II (Lean 4.37.0-rc1)
+        shell: bash
+        run: |
+          set -euo pipefail
+          # The root dependency cache is no longer needed on this disposable runner.
+          rm -rf .lake
+          cd checks/bounded-charity-env
+          elan toolchain install leanprover/lean4:v4.37.0-rc1
+          lake exe cache get
+          lake env lean --version | tee "$RUNNER_TEMP/version-437.log"
+          lake env lean ../../lean/BoundedCharity.lean | tee "$RUNNER_TEMP/bounded.log"
+          python3 - "$RUNNER_TEMP/bounded.log" <<'PY'
+          import pathlib, re, sys
+          output = pathlib.Path(sys.argv[1]).read_text()
+          allowed = {"propext", "Classical.choice", "Quot.sound"}
+          for name in ("EFX4x9.complete_efx_four_agents_nine_goods", "EFX4x9.efx_exists_4x9"):
+              matches = re.findall(r"'" + re.escape(name) + r"' depends on axioms:\s*\[([^]]*)\]", output)
+              if len(matches) != 1 or set(a.strip() for a in matches[0].split(",")) != allowed:
+                  raise SystemExit("Missing or unexpected axioms: " + name)
+          PY
+          {
+            echo '## Route II passed'
+            echo
+            sed 's/^/    /' "$RUNNER_TEMP/version-437.log"
+            grep -F 'depends on axioms:' "$RUNNER_TEMP/bounded.log" | sed 's/^/    /'
+          } >> "$GITHUB_STEP_SUMMARY"

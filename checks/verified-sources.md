@@ -24,3 +24,7 @@ EFX4x9.efx_exists_4x9                        [propext, Classical.choice, Quot.so
 ~~~
 
 The separate [favourite-pattern endpoint audit](favourite-patterns-axioms.md) records the third proof's checks.
+
+## Public source replays
+
+The [GitHub Actions verification runs](https://github.com/jb11206/EFX_4x9/actions/workflows/verify.yml) record the exact checked commit, toolchain versions, current SHA-256 hashes (including `lean/BoundedCharity.lean`), and the endpoint audits. The table above describes the historical checks; it is not changed retrospectively. A successful completed run records a replay of the public source bytes at its commit.
