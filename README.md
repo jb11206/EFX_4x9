@@ -1,3 +1,5 @@
+**DOI:** [10.13140/rg.2.2.11907.13608](https://doi.org/10.13140/rg.2.2.11907.13608)
+
 # Complete EFX for four agents and nine goods
 
 This is the companion proof archive for *Three analytical proofs of complete EFX for four agents and nine goods*, by J. Bratby.
